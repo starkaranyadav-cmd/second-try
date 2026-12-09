@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration</title>
+  <link rel="stylesheet" href="saturdayEight_registration.css">
+  <script src="saturdayEight_register.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <!-- navbar -->
+  <div class="container">
+    <div class="logo">karan</div>
+    <div class="content">
+      <ul>
+        <li><a href="saturdayEight.html">Home</a></li>
+        <li><a href="#">About us</a></li>
+        <li><a href="workplan.html">Work plan</a></li>
+        <li><a href="saturdayEight_registration.html">Registration</a></li>
+        <li><a href="#">Contact us</a></li>
+      </ul>
+    </div>
+  </div>
+  <!-- navbar end -->
+
+  <br>
+  <!-- registration form start -->
+  <div class="reg_main" align="center">
+    <div class="rag_body">
+      <form onsubmit="reg(event)"> 
+        <h3>Registration</h3>
+        
+        <p>Name:</p>
+        <input type="text" placeholder="Enter Name" id="name">
+        <span id="nameError"></span>
+
+        <p>Email:</p>
+        <input type="email" placeholder="ex12@gmail.com" id="email">
+        <span id="emailError"></span>
+
+        <p>Mobile:</p>
+        <input type="text" placeholder="1234567890" id="mobile">
+        <span id="mobileError"></span>
+
+        <p>Password:</p>
+        <input type="password" placeholder="Enter Strong Password" id="pass"> 
+        <span id="passError"></span>
+
+        <p>Confirm Password:</p>
+        <input type="password" placeholder="Re Enter Password" id="conpass">
+        <span id="conpassError"></span>
+      
+        <br><br>
+        <button type="submit" id="btn">Register</button>
+
+        <hr>OR<hr>
+
+        <p>Already Created <a href="login.html" style="color: aliceblue;">Login</a></p>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function reg(event){
+      event.preventDefault();
+
+      // Name validation
+      let name=document.getElementById("name").value;
+      let namerule=/^[A-Za-z]{2,20}$/;
+      if(!namerule.test(name)){
+          document.getElementById("nameError").innerHTML="Invalid ";
+          document.getElementById("nameError").style.color="white";
+          document.getElementById("nameError").style.backgroundColor="red";
+      } else {
+          document.getElementById("nameError").innerHTML="";
+      }
+
+      // Email validation
+      let email=document.getElementById("email").value;
+      let emailrule=/^[\w.-]+@[A-Za-z]+\.[A-Za-z]{2,}$/;
+      if(!emailrule.test(email)){
+          document.getElementById("emailError").innerHTML="Invalid ";
+          document.getElementById("emailError").style.color="white";
+          document.getElementById("emailError").style.backgroundColor="red";
+      } else {
+          document.getElementById("emailError").innerHTML="";
+      }
+
+      // Mobile validation (10 digits)
+      let mobile=document.getElementById("mobile").value;
+      let mobilerule=/^[0-9]{10}$/;
+      if(!mobilerule.test(mobile)){
+          document.getElementById("mobileError").innerHTML="Invalid ";
+          document.getElementById("mobileError").style.color="white";
+          document.getElementById("mobileError").style.backgroundColor="red";
+      } else {
+          document.getElementById("mobileError").innerHTML="";
+      }
+
+      // Password validation (min 8 chars, at least 1 letter + 1 number)
+      let pass=document.getElementById("pass").value;
+      let passrule=/^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{8,}$/;
+      if(!passrule.test(pass)){
+          document.getElementById("passError").innerHTML="Weak ";
+          document.getElementById("passError").style.color="white";
+          document.getElementById("passError").style.backgroundColor="red";
+      } else {
+          document.getElementById("passError").innerHTML="";
+      }
+
+      // Confirm Password validation (must match password)
+      let conpass=document.getElementById("conpass").value;
+      if(conpass !== pass){
+          document.getElementById("conpassError").innerHTML="Password not matched";
+          document.getElementById("conpassError").style.color="white";
+          document.getElementById("conpassError").style.backgroundColor="red";
+      } else {
+          document.getElementById("conpassError").innerHTML="";
+      }
+    }
+  </script>
+</body>
+</html>

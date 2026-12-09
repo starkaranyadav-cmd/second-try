@@ -1,0 +1,105 @@
+
+
+/* *************************************navbar********************** */
+body{
+     margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+            min-height: 100vh;
+        }
+
+.container {
+            width: 100%;
+            height: 50px;
+            border: 1px solid black;
+            display: flex;
+            border-radius: 10px;
+            justify-content: space-between;
+          background: rgba(255, 255, 255, 0.9);
+        }
+
+        .logo {
+            padding: 18px 10px;
+            font-size: large;
+            font-family: Arial, Helvetica, sans-serif;
+
+
+        }
+
+        .logo:hover {
+            color: white;
+            background: black;
+            border: 1px solid black;
+            border-radius: 10px;
+
+
+        }
+
+        .content ul {
+            list-style-type: none;
+            text-align: right;
+            padding: opx 20px;
+        }
+
+        .content ul li {
+            display: inline;
+            padding-left: 20px;
+            padding: 10px;
+            text-decoration: none;
+        }
+
+        .content ul li a:hover {
+            background-color: rgb(23, 1, 1);
+            padding: 10px 10px;
+            color: white;
+            border-radius: 5px;
+        }
+
+        .content ul li a {
+            text-decoration: none;
+            color: black;
+            font-size: large;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+/* ***********************************end**************************************** */
+
+
+/* ***********************************registar**************************************** */
+.rag_body{
+    width: 400px;
+    height: 700px;
+    background:linear-gradient(skyblue,blue);
+    padding: 30px;
+    justify-content: center;
+    border: 1px solid black;
+    box-shadow:  2px 2px 8px 4px rgb(49, 47, 47);
+    text-align: left;
+}
+
+.rag_body input{
+    width: 300px;
+    height: 30px;
+    border: 1px solid black;
+    border-radius: 8px;
+    padding: 9px;
+}
+#btn{
+    width: 300px;
+    height: 30px;
+     border: 1px solid black;
+    border-radius: 8px;
+    padding: 9px;
+}
+
+
+#btn:hover{
+    color:rgb(237, 233, 233);
+    background-color: rgb(72, 156, 229);
+}
+
+
+.rag_body span{
+    padding: 0px;
+   
+}
+/* ***********************************end**************************************** */
